@@ -1,0 +1,28 @@
+name = "salon-d1-worker"
+main = "src/index.ts"
+compatibility_date = "2026-05-25"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = "./public"
+
+[observability]
+enabled = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "salon-production"
+database_id = "8e69d57b-73a0-4f36-b486-2190cc295371"
+
+
+
+[ai]
+binding = "AI"
+
+[vars]
+ALLOWED_ORIGIN = "https://salon.geniuzlab.com"
+ENV = "production"
+
+[[routes]]
+pattern = "salon.geniuzlab.com"
+custom_domain = true

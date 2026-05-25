@@ -1,0 +1,21 @@
+{
+  "name": "salon-d1-worker",
+  "version": "1.0.0",
+  "description": "Cloudflare D1 multi-tenant salon website platform",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "type-check": "tsc --noEmit",
+    "cf-typegen": "wrangler types",
+    "auth:login": "wrangler login",
+    "auth:whoami": "wrangler whoami",
+    "auth:logout": "wrangler logout"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240821.1",
+    "typescript": "^5.5.2",
+    "wrangler": "^3.57.1"
+  }
+}

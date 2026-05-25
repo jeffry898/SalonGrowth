@@ -1,0 +1,129 @@
+Audit for http://127.0.0.1:8787/proposal/aruni-abeywickrama-salon-kandana?lang=en: Found 127 lines with visible Sinhala characters in English mode.
+
+Line 524: <a href="#accept-now" class="topbar-cta" data-en="Accept Proposal" data-si="යෝජනාව ස්ථිර කරන්න">යෝජනාව ස්ථිර කරන්න</a>
+Line 533: <div class="salon-meta-label" data-en="Exclusive Proposal for" data-si="සුවිශේෂී වෙබ් අඩවි යෝජනාව">සුවිශේෂී වෙබ් අඩවි යෝජනාව</div>
+Line 540: <h1 class="hero-headline si-h" data-en="Your Premium Website<br>Is Ready to Launch" data-si="ඔබේ ව්‍යාපාරයට ගැලපෙන<br>Premium වෙබ් අඩවිය සූදානම්!">ඔබේ ව්‍යාපාරයට ගැලපෙන<br>Premium වෙබ් අඩවිය සූදානම්!</h1>
+Line 542: <p class="hero-sub si-h" data-en="We&#39;ve designed a conversion-optimised website for Aruni Abeywickrama Salon Updated Admin. Clients find you on Google, book via WhatsApp in seconds, and trust your business from the first click." data-si="Aruni Abeywickrama Salon Updated Admin වෙනුවෙන් විශේෂයෙන් සැලසුම් කළ වෘත්තීය මට්ටමේ වෙබ් අඩවියක් Geniuzlab විසින් සූදානම් කර ඇත. මෙය Google සෙවුම් අතර ඉහළින්ම දිස්වන අතර, ගනුදෙනුකරුවන්ට පහසුවෙන්ම WhatsApp හරහා වේලාවන් වෙන්කරවා (Book) ගත හැකිය.">Aruni Abeywickrama Salon Updated Admin වෙනුවෙන් විශේෂයෙන් සැලසුම් කළ වෘත්තීය මට්ටමේ වෙබ් අඩවියක් Geniuzlab විසින් සූදානම් කර ඇත. මෙය Google සෙවුම් අතර ඉහළින්ම දිස්වන අතර, ගනුදෙනුකරුවන්ට පහසුවෙන්ම WhatsApp හරහා වේලාවන් වෙන්කරවා (Book) ගත හැකිය.</p>
+Line 551: <a href="#accept-now" class="cta-primary" data-en="🚀 Accept &amp; Get Started" data-si="🚀 යෝජනාව ස්ථිර කරන්න">🚀 යෝජනාව ස්ථිර කරන්න</a>
+Line 552: <a href="/preview/aruni-abeywickrama-salon-kandana" target="_blank" class="cta-secondary" data-en="👁 View Your Preview" data-si="👁 වෙබ් අඩවිය නරඹන්න">👁 වෙබ් අඩවිය නරඹන්න</a>
+Line 562: <h3 class="si-h" data-en="Launch Month Special Offer" data-si="මෙම මාසය සඳහා සීමිත දීමනාව">මෙම මාසය සඳහා සීමිත දීමනාව</h3>
+Line 563: <p class="si-h" data-en="Get a fully customized site launched in 48 hours with zero setup fee for the first 3 salons in the Kandana area who sign up this week! Valid until May 31, 2026." data-si="වෙබ් අඩවිය සාදා ගැනීමේ ආරම්භක ගාස්තුව (One-time Setup Fee) රු. 33,000 සිට රු. 20,000 දක්වා අඩු කර ඇත. මෙම විශේෂ දීමනාව ලබා ගැනීමට May 31, 2026 ට පෙර ස්ථිර කරන්න.">වෙබ් අඩවිය සාදා ගැනීමේ ආරම්භක ගාස්තුව (One-time Setup Fee) රු. 33,000 සිට රු. 20,000 දක්වා අඩු කර ඇත. මෙම විශේෂ දීමනාව ලබා ගැනීමට May 31, 2026 ට පෙර ස්ථිර කරන්න.</p>
+Line 571: <div class="cap-label si-h" data-en="This Week&#x27;s Remaining Setup Slots" data-si="මෙම සතිය සඳහා ඉතිරිව ඇති සීමිත අවස්ථා">මෙම සතිය සඳහා ඉතිරිව ඇති සීමිත අවස්ථා</div>
+Line 573: <div class="cap-note si-h" data-en="We accept only &lt;strong&gt;8 new setups per week&lt;/strong&gt; to ensure quality. Book your slot now." data-si="ගුණාත්මක සේවාවක් සැපයීම සඳහා අප සතියකට ලබා ගන්නේ නව වෙබ් අඩවි &lt;strong&gt;8ක්&lt;/strong&gt; පමණි.">ගුණාත්මක සේවාවක් සැපයීම සඳහා අප සතියකට ලබා ගන්නේ නව වෙබ් අඩවි <strong>8ක්</strong> පමණි.</div>
+Line 576: <div class="cap-deadline si-h" data-en="Offer valid&lt;br&gt;until May 31, 2026" data-si="දීමනාව වලංගු වන්නේ&lt;br&gt;May 31, 2026 දක්වා පමණි">දීමනාව වලංගු වන්නේ<br>May 31, 2026 දක්වා පමණි</div>
+Line 582: <div class="card-eyebrow si-h" data-en="Why Your Salon Needs This" data-si="ව්‍යාපාරික වටිනාකම">ව්‍යාපාරික වටිනාකම</div>
+Line 583: <h2 class="si-h" data-en="What a Website Does for Your Business" data-si="Website එකක් ඔබේ salon-ය කෙසේ වෙනස් කරයිද?">Website එකක් ඔබේ salon-ය කෙසේ වෙනස් කරයිද?</h2>
+Line 587: <div class="value-title si-h" data-en="Found on Google" data-si="Google සෙවුම් අතරට එක් වේ">Google සෙවුම් අතරට එක් වේ</div>
+Line 588: <div class="value-desc si-h" data-en="Clients searching &quot;salon in Kandana&quot; will find you — not just on Instagram, but on Google too." data-si="ගනුදෙනුකරුවන් Google හි &quot;Kandana හි සැලෝන්&quot; ලෙස සෙවූ විට ඔබේ ව්‍යාපාරය පහසුවෙන්ම සොයාගත හැකිය.">ගනුදෙනුකරුවන් Google හි "Kandana හි සැලෝන්" ලෙස සෙවූ විට ඔබේ ව්‍යාපාරය පහසුවෙන්ම සොයාගත හැකිය.</div>
+Line 592: <div class="value-title si-h" data-en="Instant WhatsApp Booking" data-si="පහසු WhatsApp Booking">පහසු WhatsApp Booking</div>
+Line 593: <div class="value-desc si-h" data-en="Clients book without calling. One tap on the WhatsApp button and their appointment is requested instantly." data-si="ගනුදෙනුකරුවන්ට ඇමතුම් ලබා නොදී, එක් ක්ලික් කිරීමකින් පහසුවෙන්ම WhatsApp හරහා වේලාවන් වෙන්කරවා ගත හැකිය.">ගනුදෙනුකරුවන්ට ඇමතුම් ලබා නොදී, එක් ක්ලික් කිරීමකින් පහසුවෙන්ම WhatsApp හරහා වේලාවන් වෙන්කරවා ගත හැකිය.</div>
+Line 597: <div class="value-title si-h" data-en="Premium Brand Image" data-si="විශ්වාසනීය ප්‍රතිරූපය">විශ්වාසනීය ප්‍රතිරූපය</div>
+Line 598: <div class="value-desc si-h" data-en="Clients trust salons with a professional website far more than one with only an Instagram page." data-si="වෘත්තීය මට්ටමේ වෙබ් අඩවියක් තිබීම සැලෝන් ව්‍යාපාරයක විශ්වාසනීයත්වය සහ පිළිගැනීම බෙහෙවින් ඉහළ නංවයි.">වෘත්තීය මට්ටමේ වෙබ් අඩවියක් තිබීම සැලෝන් ව්‍යාපාරයක විශ්වාසනීයත්වය සහ පිළිගැනීම බෙහෙවින් ඉහළ නංවයි.</div>
+Line 602: <div class="value-title si-h" data-en="Mobile-First Design" data-si="ජංගම දුරකථන සඳහා මනාව ගැලපෙන">ජංගම දුරකථන සඳහා මනාව ගැලපෙන</div>
+Line 603: <div class="value-desc si-h" data-en="85% of your clients browse on their phones. Your site is pixel-perfect on every screen size." data-si="85% කට වඩා ගනුදෙනුකරුවන් ජංගම දුරකථන භාවිතා කරන බැවින්, ඕනෑම දුරකථනයක ඉතා වේගයෙන් සහ පැහැදිලිව දිස්වන ලෙස වෙබ් අඩවිය සකසා ඇත.">85% කට වඩා ගනුදෙනුකරුවන් ජංගම දුරකථන භාවිතා කරන බැවින්, ඕනෑම දුරකථනයක ඉතා වේගයෙන් සහ පැහැදිලිව දිස්වන ලෙස වෙබ් අඩවිය සකසා ඇත.</div>
+Line 607: <div class="value-title si-h" data-en="Edit It Yourself" data-si="පහසු පාලක පැනලය">පහසු පාලක පැනලය</div>
+Line 608: <div class="value-desc si-h" data-en="Update services, prices, and photos yourself anytime via your private dashboard. No tech skills needed." data-si="වෙබ් අඩවියේ ඡායාරූප, සේවාවන් සහ මිල ගණන් ඕනෑම වේලාවක ඔබටම පහසුවෙන් යාවත්කාලීන (Update) කළ හැකිය.">වෙබ් අඩවියේ ඡායාරූප, සේවාවන් සහ මිල ගණන් ඕනෑම වේලාවක ඔබටම පහසුවෙන් යාවත්කාලීන (Update) කළ හැකිය.</div>
+Line 612: <div class="value-title si-h" data-en="See Who Visits" data-si="පාරිභෝගික දත්ත විශ්ලේෂණය">පාරිභෝගික දත්ත විශ්ලේෂණය</div>
+Line 613: <div class="value-desc si-h" data-en="See how many clients viewed your page, clicked WhatsApp, or checked your services — all in your dashboard." data-si="වෙබ් අඩවියට පැමිණි පිරිස සහ WhatsApp ක්ලික් කළ ගණන වැනි තොරතුරු ඔබේ පාලක පැනලයෙන් පහසුවෙන්ම බලාගත හැකිය.">වෙබ් අඩවියට පැමිණි පිරිස සහ WhatsApp ක්ලික් කළ ගණන වැනි තොරතුරු ඔබේ පාලක පැනලයෙන් පහසුවෙන්ම බලාගත හැකිය.</div>
+Line 620: <div class="card-eyebrow si-h" data-en="What We Built for You" data-si="සුවිශේෂී සැලසුම">සුවිශේෂී සැලසුම</div>
+Line 621: <h2 class="si-h" data-en="Your Custom Website — Already Built" data-si="ඔබේ website සකස් කළ ආකාරය">ඔබේ website සකස් කළ ආකාරය</h2>
+Line 628: <div class="card-eyebrow si-h" data-en="About Geniuzlab" data-si="අපගේ සන්නාමය">අපගේ සන්නාමය</div>
+Line 629: <h2 class="si-h" data-en="Sri Lanka's #1 Salon Digital Platform" data-si="ශ්‍රී ලංකාවේ #1 Salon Digital Platform">ශ්‍රී ලංකාවේ #1 Salon Digital Platform</h2>
+Line 630: <p class="si-h" data-en="Geniuzlab specialises in helping salons and beauty businesses across Sri Lanka grow their client base with professional websites, online bookings, and smart digital marketing." data-si="Geniuzlab හරහා ශ්‍රී ලංකාවේ සැලෝන් ව්‍යාපාර සඳහා වෘත්තීය මට්ටමේ වෙබ් අඩවි, ඔන්ලයින් බුකින් පහසුකම් සහ ඩිජිටල් අලෙවිකරණ සේවාවන් සලසයි.">Geniuzlab හරහා ශ්‍රී ලංකාවේ සැලෝන් ව්‍යාපාර සඳහා වෘත්තීය මට්ටමේ වෙබ් අඩවි, ඔන්ලයින් බුකින් පහසුකම් සහ ඩිජිටල් අලෙවිකරණ සේවාවන් සලසයි.</p>
+Line 635: <div class="trust-label" data-en="Salon profiles" data-si="සැලෝන් පැතිකඩ">සැලෝන් පැතිකඩ</div>
+Line 640: <div class="trust-label si-h" data-en="Global CDN — ultra-fast" data-si="Global CDN — ඉහළම වේගය">Global CDN — ඉහළම වේගය</div>
+Line 650: <div class="trust-label si-h" data-en="Every device, perfect" data-si="සෑම device-කම">සෑම device-කම</div>
+Line 655: <div class="trust-label si-h" data-en="Found on Google" data-si="Google සෙවුම්වල මුල් තැනට">Google සෙවුම්වල මුල් තැනට</div>
+Line 660: <div class="trust-label si-h" data-en="Edit content yourself" data-si="පහසුවෙන් වෙනස් කළ හැකි">පහසුවෙන් වෙනස් කළ හැකි</div>
+Line 667: <div class="card-eyebrow si-h" data-en="Instagram vs. Professional Website" data-si="සංසන්දනය">සංසන්දනය</div>
+Line 668: <h2 class="si-h" data-en="Why a Website Beats Instagram-Only" data-si="Instagram page-ම ඇතිද? Website-ය ගත යුතු ඇයි?">Instagram page-ම ඇතිද? Website-ය ගත යුතු ඇයි?</h2>
+Line 669: <p class="si-h" data-en="Most salons only have Instagram. A website puts you ahead of 90% of your local competition." data-si="බොහෝ සැලෝන් ආයතන සමාජ මාධ්‍ය පමණක් භාවිතා කරයි. නමුත් වෘත්තීය මට්ටමේ වෙබ් අඩවියක් තිබීම ඔබේ ව්‍යාපාරය තරඟකරුවන් අතර ඉදිරියෙන්ම තබයි.">බොහෝ සැලෝන් ආයතන සමාජ මාධ්‍ය පමණක් භාවිතා කරයි. නමුත් වෘත්තීය මට්ටමේ වෙබ් අඩවියක් තිබීම ඔබේ ව්‍යාපාරය තරඟකරුවන් අතර ඉදිරියෙන්ම තබයි.</p>
+Line 675: <th class="comp-head-us si-h" data-en="Geniuzlab Website ✨" data-si="Geniuzlab වෙබ් අඩවිය ✨">Geniuzlab වෙබ් අඩවිය ✨</th>
+Line 680: <td class="si-h" data-en="Shows on Google search" data-si="Google සෙවුම් අතර දිස්වීම">Google සෙවුම් අතර දිස්වීම</td>
+Line 685: <td class="si-h" data-en="WhatsApp booking button" data-si="WhatsApp බුකින් බොත්තම">WhatsApp බුකින් බොත්තම</td>
+Line 690: <td class="si-h" data-en="Service menu + prices" data-si="සේවා ලැයිස්තුව සහ මිල ගණන්">සේවා ලැයිස්තුව සහ මිල ගණන්</td>
+Line 695: <td class="si-h" data-en="Professional brand image" data-si="වෘත්තීය ප්‍රතිරූපය">වෘත්තීය ප්‍රතිරූපය</td>
+Line 700: <td class="si-h" data-en="Google Maps integration" data-si="Google සිතියම් සම්බන්ධතාව">Google සිතියම් සම්බන්ධතාව</td>
+Line 705: <td class="si-h" data-en="Client testimonials section" data-si="පාරිභෝගික අදහස් දැක්වීම්">පාරිභෝගික අදහස් දැක්වීම්</td>
+Line 710: <td class="si-h" data-en="Visitor analytics dashboard" data-si="පැමිණෙන පිරිස් නිරීක්ෂණය">පැමිණෙන පිරිස් නිරීක්ෂණය</td>
+Line 715: <td class="si-h" data-en="Update content without paying a dev" data-si="නොමිලේම තොරතුරු වෙනස් කිරීම">නොමිලේම තොරතුරු වෙනස් කිරීම</td>
+Line 725: <div class="card-eyebrow" data-en="Pricing &amp; Invoice Summary" data-si="ගාස්තු සහ ඉන්වොයිසිය">ගාස්තු සහ ඉන්වොයිසිය</div>
+Line 726: <h2 class="si-h" data-en="Transparent Pricing — No Hidden Fees" data-si="පැහැදිලි මිල ගණන් — සඟවන ලද ගාස්තු නොමැත">පැහැදිලි මිල ගණන් — සඟවන ලද ගාස්තු නොමැත</h2>
+Line 730: <div class="price-main-badge si-h" data-en="🎉 Launch Offer — May 2026" data-si="🎉 දීමනාව — May 2026">🎉 දීමනාව — May 2026</div>
+Line 735: <div class="price-unit si-h" data-en="One-time setup fee (design &amp; launch)" data-si="ආරම්භක සැකසුම් ගාස්තුව (එක් වරක් පමණක්)">ආරම්භක සැකසුම් ගාස්තුව (එක් වරක් පමණක්)</div>
+Line 736: <div class="price-monthly si-h" data-en="Then: <strong>Rs. 3,000/month</strong>" data-si="ඉන් පසු මාසිකව: <strong>රු. 3,000</strong>">ඉන් පසු මාසිකව: <strong>රු. 3,000</strong></div>
+Line 739: <span class="si-h" data-en="💬 Ask about pricing on WhatsApp" data-si="💬 මිල ගැන අසන්න (WhatsApp)">💬 මිල ගැන අසන්න (WhatsApp)</span>
+Line 742: <span class="si-h" data-en="Accept proposal" data-si="යෝජනාව ස්ථිර කරන්න">යෝජනාව ස්ථිර කරන්න</span>
+Line 751: <th class="si-h" data-en="Service" data-si="සේවාව">සේවාව</th>
+Line 752: <th class="si-h" data-en="Details" data-si="විස්තර">විස්තර</th>
+Line 753: <th class="si-h" data-en="Amount" data-si="ගාස්තුව">ගාස්තුව</th>
+Line 759: <div class="si-h" data-en="<strong>Website Design &amp; Setup</strong>" data-si="<strong>වෙබ් අඩවි සැලසුම් කිරීම සහ සැකසීම</strong>"><strong>වෙබ් අඩවි සැලසුම් කිරීම සහ සැකසීම</strong></div>
+Line 762: <div class="si-h" data-en="Custom theme, content &amp; launch (Launch Offer)" data-si="සුවිශේෂී තේමා, සැලසුම් සහ ඇතුළත් කිරීම් (හඳුන්වාදීමේ දීමනාව)">සුවිශේෂී තේමා, සැලසුම් සහ ඇතුළත් කිරීම් (හඳුන්වාදීමේ දීමනාව)</div>
+Line 765: <span class="si-h" data-en="<span style='text-decoration:line-through;color:var(--muted);font-size:0.85rem'>Rs. 33,000</span><strong style='color:var(--green)'> Rs. 20,000</strong>" data-si="<span style='text-decoration:line-through;color:var(--muted);font-size:0.85rem'>රු. 33,000</span><strong style='color:var(--green)'> රු. 20,000</strong>"><span style="text-decoration:line-through;color:var(--muted);font-size:0.85rem">රු. 33,000</span><strong style="color:var(--green)"> රු. 20,000</strong></span>
+Line 770: <div class="si-h" data-en="<strong>Monthly Hosting &amp; Support</strong>" data-si="<strong>මාසික Hosting සහ තාක්ෂණික සහාය</strong>"><strong>මාසික Hosting සහ තාක්ෂණික සහාය</strong></div>
+Line 773: <div class="si-h" data-en="Cloudflare CDN servers, SSL security &amp; support" data-si="Cloudflare CDN සේවාදායක, SSL ආරක්ෂණය සහ තාක්ෂණික සහාය">Cloudflare CDN සේවාදායක, SSL ආරක්ෂණය සහ තාක්ෂණික සහාය</div>
+Line 775: <td class="si-h" data-en="Rs. 3,000/mo" data-si="රු. 3,000/මසකට">රු. 3,000/මසකට</td>
+Line 779: <div class="si-h" data-en="<strong>Domain Registration <span style='font-weight:400;color:var(--muted)'>(Optional)</span></strong>" data-si="<strong>ඩොමේන් නාමය ලියාපදිංචි කිරීම <span style='font-weight:400;color:var(--muted)'>(අත්‍යවශ්‍ය නොවේ)</span></strong>"><strong>ඩොමේන් නාමය ලියාපදිංචි කිරීම <span style="font-weight:400;color:var(--muted)">(අත්‍යවශ්‍ය නොවේ)</span></strong></div>
+Line 782: <div class="si-h" data-en="e.g. aruni-abeywickrama-salon-upd.lk — 1 year registry" data-si="උදා: aruni-abeywickrama-salon-upd.lk — වසර 1ක් සඳහා ලියාපදිංචිය">උදා: aruni-abeywickrama-salon-upd.lk — වසර 1ක් සඳහා ලියාපදිංචිය</div>
+Line 784: <td class="si-h" data-en="Rs. 1,800" data-si="රු. 1,800">රු. 1,800</td>
+Line 788: <div class="si-h" data-en="<strong>Domain Configuration <span style='font-weight:400;color:var(--muted)'>(Optional)</span></strong>" data-si="<strong>ඩොමේන් සැකසුම් ගාස්තු <span style='font-weight:400;color:var(--muted)'>(අත්‍යවශ්‍ය නොවේ)</span></strong>"><strong>ඩොමේන් සැකසුම් ගාස්තු <span style="font-weight:400;color:var(--muted)">(අත්‍යවශ්‍ය නොවේ)</span></strong></div>
+Line 791: <div class="si-h" data-en="DNS, CNAME records &amp; SSL routing" data-si="DNS, CNAME සහ SSL ආරක්ෂණ සැකසුම්">DNS, CNAME සහ SSL ආරක්ෂණ සැකසුම්</div>
+Line 793: <td class="si-h" data-en="Rs. 500" data-si="රු. 500">රු. 500</td>
+Line 800: <div class="invoice-total-label si-h" data-en="First-Month Total" data-si="පළමු මාසයේ මුළු ගාස්තුව">පළමු මාසයේ මුළු ගාස්තුව</div>
+Line 802: ආරම්භක ගාස්තුව + පළමු මාසයේ ගාස්තුව + ඩොමේන් ගාස්තු
+Line 805: <div class="invoice-total-amount si-h" data-en="Rs. 25,300" data-si="රු. 25,300">රු. 25,300</div>
+Line 809: * මෙම යෝජනාව ස්ථිර කිරීමේදී (Accept) කිසිදු පූර්ව ගෙවීමක් අවශ්‍ය නොවේ. වෙබ් අඩවියේ වැඩ නිමවූ පසු ඔබ සම්පූර්ණයෙන්ම සෑහීමකට පත් වුවහොත් පමණක් ගෙවීම් කළ හැකිය. ඩොමේන් (Domain) ලබාගැනීම අනිවාර්ය නොවන අතර, ඔබට දැනටමත් ඩොමේන් එකක් තිබේ නම් එය නොමිලේ සම්බන්ධ කර දෙනු ලැබේ.
+Line 815: ගෙවීම් සහ බැංකු විස්තර
+Line 818: බැංකු තැන්පතු හෝ Direct Bank Transfer මඟින් ගෙවීම් කළ හැකිය. ගෙවීම් සිදුකළ පසු රිසිට්පතේ ඡායාරූපය <a href="https://wa.me/94719577777?text=Payment%20receipt%20%E2%80%94%20Aruni%20Abeywickrama%20Salon%20Updated%20Admin%20(aruni-abeywickrama-salon-kandana)" target="_blank" rel="noopener" style="color:var(--p)">Geniuzlab WhatsApp (+94 71 957 7777)</a> හරහා යොමු කරන්න.
+Line 822: ගිණුමේ නම: <strong style="color:var(--text)">Geniuzlab</strong><br>
+Line 823: බැංකුව: <strong style="color:var(--text)">Sampath Bank</strong><br>
+Line 824: ගිණුම් අංකය: <strong style="color:var(--text)">111714004889</strong><br>
+Line 825: ගිණුම් වර්ගය: <strong style="color:var(--text)">Business Savings Account</strong><br>
+Line 826: යොමුව: <strong style="color:var(--text)">Website Setup - Aruni Abeywickrama Salon Updated Admin</strong>
+Line 833: <div class="card-eyebrow" data-en="Everything Included" data-si="ඇතුළත් දෑ">ඇතුළත් දෑ</div>
+Line 834: <h2 class="si-h" data-en="Everything You Get" data-si="ඔබට ලැබෙන සෑම දෙයක්ම">ඔබට ලැබෙන සෑම දෙයක්ම</h2>
+Line 839: <li class="si-h" data-en="<span class='fi'>✅</span>Full service menu — editable from your dashboard" data-si="<span class='fi'>✅</span>Service menu with descriptions (ඔබ ම edit කළ හැකිය)"><span class="fi">✅</span>Service menu with descriptions (ඔබ ම edit කළ හැකිය)</li>
+Line 843: <li class="si-h" data-en="<span class='fi'>✅</span>Self-serve client dashboard — update content yourself" data-si="<span class='fi'>✅</span>Self-serve client dashboard — ඔබ ම update කරන්න"><span class="fi">✅</span>Self-serve client dashboard — ඔබ ම update කරන්න</li>
+Line 844: <li class="si-h" data-en="<span class='fi'>✅</span>Custom domain setup (buy through us or use your own)" data-si="<span class='fi'>✅</span>Domain connection (ඔබ ගත යුතු හෝ දැනටමත් ඇතිද)"><span class="fi">✅</span>Domain connection (ඔබ ගත යුතු හෝ දැනටමත් ඇතිද)</li>
+Line 851: <div class="card-eyebrow" data-en="Your Domain Name" data-si="ඔබේ ඩොමේන් නාමය">ඔබේ ඩොමේන් නාමය</div>
+Line 852: <h2 class="si-h" data-en="Choose Your Domain Name" data-si="ඔබේ salon-ය සඳහා domain name">ඔබේ salon-ය සඳහා domain name</h2>
+Line 853: <p class="si-h" data-en="A professional domain makes your business easy to find and remember. These options are available based on your salon name:" data-si="වෘත්තීය මට්ටමේ ඩොමේන් නාමයක් (උදා: aruni-abeywickrama-salon-upd.lk) ඔබේ ව්‍යාපාරයේ විශ්වාසනීයත්වය සහ පිළිගැනීම ඉහළ නංවන අතර, ගනුදෙනුකරුවන්ට වෙබ් අඩවිය පහසුවෙන් මතක තබා ගැනීමට උපකාරී වේ.">වෘත්තීය මට්ටමේ ඩොමේන් නාමයක් (උදා: aruni-abeywickrama-salon-upd.lk) ඔබේ ව්‍යාපාරයේ විශ්වාසනීයත්වය සහ පිළිගැනීම ඉහළ නංවන අතර, ගනුදෙනුකරුවන්ට වෙබ් අඩවිය පහසුවෙන් මතක තබා ගැනීමට උපකාරී වේ.</p>
+Line 858: <p class="si-h" style="font-size:0.88rem;color:var(--muted);margin-bottom:8px" data-en="<strong style='color:var(--text)'>Option A:</strong> We buy and configure it for you — Rs. 2,300 total" data-si="<strong style='color:var(--text)'>ක්‍රමය A:</strong> අප හරහා ලබාගැනීම — රු. 2,300 (ඩොමේන් ලියාපදිංචිය + සැකසුම් ගාස්තු)"><strong style="color:var(--text)">ක්‍රමය A:</strong> අප හරහා ලබාගැනීම — රු. 2,300 (ඩොමේන් ලියාපදිංචිය + සැකසුම් ගාස්තු)</p>
+Line 859: <p class="si-h" style="font-size:0.88rem;color:var(--muted);margin-bottom:8px" data-en="<strong style='color:var(--text)'>Option B:</strong> You own a domain — share your registrar login, we connect it free" data-si="<strong style='color:var(--text)'>ක්‍රමය B:</strong> ඔබට දැනටමත් ඩොමේන් එකක් තිබේ නම් — අප වෙත විස්තර ලබා දෙන්න, නොමිලේ සම්බන්ධ කර දෙන්නෙමු."><strong style="color:var(--text)">ක්‍රමය B:</strong> ඔබට දැනටමත් ඩොමේන් එකක් තිබේ නම් — අප වෙත විස්තර ලබා දෙන්න, නොමිලේ සම්බන්ධ කර දෙන්නෙමු.</p>
+Line 860: <p class="si-h" style="font-size:0.88rem;color:var(--muted)" data-en="<strong style='color:var(--text)'>Option C:</strong> DIY setup — point your domain using these DNS records:" data-si="<strong style='color:var(--text)'>ක්‍රමය C:</strong> ඔබ විසින්ම සම්බන්ධ කරගන්නේ නම් — පහත DNS CNAME Records ඇතුළත් කරන්න:"><strong style="color:var(--text)">ක්‍රමය C:</strong> ඔබ විසින්ම සම්බන්ධ කරගන්නේ නම් — පහත DNS CNAME Records ඇතුළත් කරන්න:</p>
+Line 873: <div class="card-eyebrow" data-en="Your Control Panel" data-si="පාලක පැනලය">පාලක පැනලය</div>
+Line 874: <h2 class="si-h" data-en="Manage Your Website Yourself" data-si="ඔබ ම ඔබේ website update කරන්න">ඔබ ම ඔබේ website update කරන්න</h2>
+Line 875: <p class="si-h" data-en="After accepting, you get instant access to your private dashboard. Update everything yourself — no tech skills or developer calls needed:" data-si="යෝජනාව ස්ථිර කළ වහාම ඔබේ පාලක පැනලයට පිවිසීමේ අවස්ථාව හිමි වේ. වෙනත් අයෙකුගේ සහයකින් තොරව ඔබටම පහසුවෙන් මේවා යාවත්කාලීන කළ හැකිය.">යෝජනාව ස්ථිර කළ වහාම ඔබේ පාලක පැනලයට පිවිසීමේ අවස්ථාව හිමි වේ. වෙනත් අයෙකුගේ සහයකින් තොරව ඔබටම පහසුවෙන් මේවා යාවත්කාලීන කළ හැකිය.</p>
+Line 879: <div class="value-desc si-h" data-en="Update business name, hours &amp; contact" data-si="සැලෝන් නම, වේලාවන් සහ දුරකථන අංක වෙනස් කිරීම">සැලෝන් නම, වේලාවන් සහ දුරකථන අංක වෙනස් කිරීම</div>
+Line 883: <div class="value-desc si-h" data-en="Upload &amp; manage your gallery photos" data-si="ඡායාරූප ඇතුළත් කිරීම සහ පාලනය කිරීම">ඡායාරූප ඇතුළත් කිරීම සහ පාලනය කිරීම</div>
+Line 887: <div class="value-desc si-h" data-en="Add, edit or remove services &amp; prices" data-si="සේවාවන් සහ මිල ගණන් ඇතුළත් කිරීම/ඉවත් කිරීම">සේවාවන් සහ මිල ගණන් ඇතුළත් කිරීම/ඉවත් කිරීම</div>
+Line 891: <div class="value-desc si-h" data-en="Update social links &amp; WhatsApp number" data-si="සමාජ මාධ්‍ය සබැඳි සහ WhatsApp අංකය යාවත්කාලීන කිරීම">සමාජ මාධ්‍ය සබැඳි සහ WhatsApp අංකය යාවත්කාලීන කිරීම</div>
+Line 895: <div class="value-desc si-h" data-en="Add client testimonials &amp; reviews" data-si="පාරිභෝගික අදහස් සහ ඇගයීම් ඇතුළත් කිරීම">පාරිභෝගික අදහස් සහ ඇගයීම් ඇතුළත් කිරීම</div>
+Line 899: <div class="value-desc si-h" data-en="Toggle your site live when ready" data-si="වෙබ් අඩවිය අන්තර්ජාලයට එක් කිරීම (Live Toggle)">වෙබ් අඩවිය අන්තර්ජාලයට එක් කිරීම (Live Toggle)</div>
+Line 906: <div class="card-eyebrow" data-en="Accept Your Proposal" data-si="යෝජනාව ස්ථිර කිරීම">යෝජනාව ස්ථිර කිරීම</div>
+Line 907: <h2 class="si-h" style="font-size:1.6rem" data-en="🚀 Accept &amp; Go Online Today" data-si="🚀 ගිවිසුම Accept කර Online වන්න">🚀 ගිවිසුම Accept කර Online වන්න</h2>
+Line 908: <p class="si-h" style="margin-bottom:20px" data-en="Click accept and your onboarding dashboard opens instantly. No payment required upfront — we discuss payment once you're happy with the preview." data-si="යෝජනාව ස්ථිර කළ වහාම ඔබේ පාලක පැනලය විවෘත වේ. මේ සඳහා කිසිදු පූර්ව ගෙවීමක් අවශ්‍ය නොවේ.">යෝජනාව ස්ථිර කළ වහාම ඔබේ පාලක පැනලය විවෘත වේ. මේ සඳහා කිසිදු පූර්ව ගෙවීමක් අවශ්‍ය නොවේ.</p>
+Line 913: <div class="step-label si-h" data-en="Accept this proposal" data-si="යෝජනාව ස්ථිර කිරීම">යෝජනාව ස්ථිර කිරීම</div>
+Line 917: <div class="step-label si-h" data-en="Access your dashboard" data-si="පාලක පැනලයට පිවිසීම">පාලක පැනලයට පිවිසීම</div>
+Line 921: <div class="step-label si-h" data-en="Customise your site" data-si="වෙබ් අඩවිය සකසා ගැනීම">වෙබ් අඩවිය සකසා ගැනීම</div>
+Line 925: <div class="step-label si-h" data-en="Go live &amp; get clients!" data-si="Live කර ව්‍යාපාරය දියුණු කරගන්න!">Live කර ව්‍යාපාරය දියුණු කරගන්න!</div>
+Line 932: 🎉 යෝජනාව ස්ථිර කරන්න
+Line 936: පූර්ව ගෙවීම් අවශ්‍ය නොවේ. ඔබ ස්ථිර කළ පසු වැඩිදුර තොරතුරු සඳහා අප ඔබව සම්බන්ධ කරගන්නෙමු.
+Line 942: නැතහොත් අප සමඟ WhatsApp හරහා සම්බන්ධ වන්න
+Line 947: <span class="si-h" data-en="WhatsApp (Sinhala)" data-si="සිංහලෙන් සම්බන්ධ වන්න (WhatsApp)">සිංහලෙන් සම්බන්ධ වන්න (WhatsApp)</span>
+Line 950: <span class="si-h" data-en="WhatsApp in English" data-si="ඉංග්‍රීසියෙන් සම්බන්ධ වන්න (WhatsApp)">ඉංග්‍රීසියෙන් සම්බන්ධ වන්න (WhatsApp)</span>
+Line 952: <a href="tel:0775417282" class="wa-btn wa-ghost">📞 <span class="si-h" data-en="Call" data-si="අමතන්න">අමතන්න</span></a>
+Line 964: <span class="si-h" data-en="Powered by <a href='https://www.geniuzlab.com' target='_blank'>Geniuzlab</a> — Sri Lanka's Premier Salon Digital Platform" data-si="Powered by <a href='https://www.geniuzlab.com' target='_blank'>Geniuzlab</a> — ශ්‍රී ලංකාවේ ප්‍රමුඛතම සැලෝන් ඩිජිටල් සේවා පියස">Powered by <a href="https://www.geniuzlab.com" target="_blank">Geniuzlab</a> — ශ්‍රී ලංකාවේ ප්‍රමුඛතම සැලෝන් ඩිජිටල් සේවා පියස</span>
+Line 968: <span class="si-h" data-en="This proposal was prepared exclusively for <strong style='color:var(--text)'>Aruni Abeywickrama Salon Updated Admin</strong>, Kandana." data-si="මෙම යෝජනාව විශේෂයෙන්ම <strong style='color:var(--text)'>Aruni Abeywickrama Salon Updated Admin</strong> (Kandana) ආයතනය වෙනුවෙන් සකස් කරන ලද්දකි.">මෙම යෝජනාව විශේෂයෙන්ම <strong style="color:var(--text)">Aruni Abeywickrama Salon Updated Admin</strong> (Kandana) ආයතනය වෙනුවෙන් සකස් කරන ලද්දකි.</span>
+Line 983: <span class="si-h" data-en="Geniuzlab AI Assistant" data-si="Geniuzlab AI සහායකයා">Geniuzlab AI සහායකයා</span>
+Line 986: <span class="si-h" data-en="Ask me anything about this proposal" data-si="ඕනෑම ප්‍රශ්නයක් අසන්න">ඕනෑම ප්‍රශ්නයක් අසන්න</span>
+Line 994: <div class="msg-bubble si-h" data-en="Hi! 👋 Ask me anything about this proposal for Aruni Abeywickrama Salon Updated Admin — pricing, domains, features, timeline, or anything else!" data-si="ආයුබෝවන්! 🙏 Aruni Abeywickrama Salon Updated Admin වෙබ් අඩවි යෝජනාව පිළිබඳව ඕනෑම ප්‍රශ්නයක් මෙහිදී අසන්න. ගාස්තු, ඩොමේන්, වෙබ් අඩවියේ අංගයන් සහ සක්‍රීය කරන කාලය පිළිබඳව විමසිය හැකිය.">ආයුබෝවන්! 🙏 Aruni Abeywickrama Salon Updated Admin වෙබ් අඩවි යෝජනාව පිළිබඳව ඕනෑම ප්‍රශ්නයක් මෙහිදී අසන්න. ගාස්තු, ඩොමේන්, වෙබ් අඩවියේ අංගයන් සහ සක්‍රීය කරන කාලය පිළිබඳව විමසිය හැකිය.</div>
+Line 998: <button class="quick-btn si-h" onclick="sendQuick(this)" data-en="What's the price?" data-si="ගාස්තු කොපමණද?">ගාස්තු කොපමණද?</button>
+Line 999: <button class="quick-btn si-h" onclick="sendQuick(this)" data-en="How long to launch?" data-si="වෙබ් අඩවිය සූදානම් වීමට කොපමණ කාලයක් යයිද?">වෙබ් අඩවිය සූදානම් වීමට කොපමණ කාලයක් යයිද?</button>
+Line 1000: <button class="quick-btn si-h" onclick="sendQuick(this)" data-en="How does domain work?" data-si="ඩොමේන් නාමයක් ලබා ගන්නේ කෙසේද?">ඩොමේන් නාමයක් ලබා ගන්නේ කෙසේද?</button>
+Line 1001: <button class="quick-btn si-h" onclick="sendQuick(this)" data-en="Is there a contract?" data-si="ඕනෑම වේලාවක නතර කළ හැකිද?">ඕනෑම වේලාවක නතර කළ හැකිද?</button>
+Line 1028: chatInput.placeholder = currentLang === 'si' ? 'ප්‍රශ්නයක් ලියන්න...' : 'Type your question...';
+Line 1034: btn.textContent = currentLang === 'en' ? 'සිංහල' : 'English';
+Line 1055: btn.textContent = currentLang === 'en' ? 'සිංහල' : 'English';
+Line 1059: chatInput.placeholder = currentLang === 'si' ? 'ප්‍රශ්නයක් ලියන්න...' : 'Type your question...';
+Line 1126: ? 'කනගාටුයි, දැනට AI answer ලබා ගැනීමට නොහැකිය. WhatsApp හරහා අසන්න!'
